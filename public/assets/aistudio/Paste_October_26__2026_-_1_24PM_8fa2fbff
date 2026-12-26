@@ -1,0 +1,1420 @@
+You are modifying my EXISTING PRAMAAN application.
+
+This is a CONTROLLED, NON-DESTRUCTIVE enhancement of the current working project.
+
+DO NOT rebuild the website.
+DO NOT regenerate the application from scratch.
+DO NOT replace the current UI.
+DO NOT redesign working pages unnecessarily.
+DO NOT remove existing functionality.
+DO NOT replace the existing PRAMAAN branding.
+DO NOT change the established visual identity unless specifically instructed below.
+
+The current PRAMAAN application already has a strong working dashboard, navigation, application data, verification modules, compliance modules, Sahayak, audit functionality, analytics, and other workflows.
+
+I want to KEEP all of that.
+
+The objective of this update is ONLY to make the entry flow and officer workflow feel like a professional regulatory workplace system designed for AICTE rather than a prepared hackathon demonstration.
+
+==================================================
+CRITICAL NON-DESTRUCTIVE DEVELOPMENT RULE
+==================================================
+
+Before modifying anything:
+
+1. Inspect the existing project structure.
+2. Identify existing routes, components, state management, data models, mock APIs/server actions, authentication logic if any, and reusable UI components.
+3. REUSE existing components wherever possible.
+4. Extend the existing architecture instead of replacing it.
+5. Preserve all current working routes and functionality.
+6. Do not rewrite working modules merely for code cleanliness.
+7. Do not change existing data relationships unnecessarily.
+8. Do not remove existing synthetic application data.
+9. Do not alter the current PRAMAAN visual language unnecessarily.
+10. Do not introduce breaking changes.
+
+Think of this as adding a professional authentication + workplace layer IN FRONT OF the existing application.
+
+The current dashboard/application system should survive this update.
+
+==================================================
+1. FIX THE CURRENT ENTRY EXPERIENCE
+==================================================
+
+CURRENT PROBLEM:
+
+When PRAMAAN is opened, it immediately loads the regulatory dashboard and already shows:
+
+- an active AICTE Scrutiny Officer persona
+- Aryabhatta Institute of Technology
+- APP-2026-1042
+- regulatory statistics
+- application-specific context
+
+This makes the application appear to be in a preconfigured demonstration state.
+
+CHANGE THIS.
+
+PRAMAAN must NOT open directly into an active application or officer session.
+
+The new default entry flow must be:
+
+PRAMAAN
+↓
+Secure Login
+↓
+Authentication
+↓
+User role and permissions resolved
+↓
+Officer Workspace
+↓
+Officer selects an application
+↓
+Existing detailed PRAMAAN regulatory workflow
+
+IMPORTANT:
+
+APP-2026-1042 and Aryabhatta Institute must NOT disappear.
+
+They should remain available in the application dataset and become accessible when the officer selects that application.
+
+Do NOT delete the existing application dashboard.
+
+Move it naturally into the authenticated workflow.
+
+==================================================
+2. CREATE A PROFESSIONAL PRAMAAN LOGIN PAGE
+==================================================
+
+Create a new default entry/login screen.
+
+The design should feel like:
+
+Government of India digital infrastructure
++
+AICTE enterprise system
++
+modern secure regulatory software
+
+NOT:
+
+consumer SaaS login
+startup website
+hackathon login
+student project
+futuristic/cyberpunk interface
+
+--------------------------------------------------
+TOP GOVERNMENT STRIP
+--------------------------------------------------
+
+Keep a restrained official-context header:
+
+Government of India
+•
+Ministry of Education
+•
+All India Council for Technical Education (AICTE)
+
+Do not falsely claim that PRAMAAN is officially deployed, certified, or endorsed.
+
+--------------------------------------------------
+PRAMAAN BRANDING
+--------------------------------------------------
+
+Use the existing PRAMAAN logo already integrated into the project.
+
+Do NOT generate another logo.
+
+Display:
+
+PRAMAAN
+
+प्रमाण से विश्वास।
+
+Trust, Backed by Proof.
+
+Supporting description:
+
+Institutional Verification & Regulatory Compliance Intelligence Platform
+
+The login page should use the same visual identity already established in the current PRAMAAN application.
+
+--------------------------------------------------
+LOGIN PANEL
+--------------------------------------------------
+
+Create:
+
+AUTHORIZED USER LOGIN
+
+Fields:
+
+User ID / Official Email
+
+Password
+
+Security Verification / Captcha-style verification
+
+Remember User ID
+
+Forgot Password?
+
+Primary button:
+
+SIGN IN
+
+Secondary support link:
+
+Need technical assistance?
+
+Add a subtle security notice:
+
+"Access to PRAMAAN is intended for authorized users. System activities may be recorded for security, accountability and audit purposes."
+
+Do NOT create fake Aadhaar authentication.
+
+Do NOT claim integration with NIC SSO, Parichay, DigiLocker authentication or any government identity provider unless it is actually implemented.
+
+Design the authentication architecture so that an authorized SSO provider could be integrated later.
+
+==================================================
+3. IMPLEMENT SAFE PROTOTYPE AUTHENTICATION
+==================================================
+
+Because external government authentication services may not be available in this environment, create a clean internal authentication abstraction.
+
+Do NOT make the login button purely decorative.
+
+Create a functional authentication flow using the practical capabilities available in the project.
+
+Use synthetic authorized users for the current implementation.
+
+For example:
+
+AICTE Scrutiny Officer
+AICTE Verification Officer
+Inspection / Expert Visit Officer
+Senior / Approving Authority
+System Administrator
+
+However:
+
+DO NOT present a giant role-selection screen before login.
+
+The user logs in using credentials.
+
+The account determines the role.
+
+Conceptually:
+
+Credentials
+→ Authenticate
+→ Retrieve user
+→ Retrieve role
+→ Retrieve permissions
+→ Establish session
+→ Open authorized workspace
+
+Create the architecture so the mock/internal authentication adapter can later be replaced with an authorized authentication provider.
+
+==================================================
+4. REMOVE "ACTIVE PERSONA" FROM NORMAL USER EXPERIENCE
+==================================================
+
+The current header contains:
+
+ACTIVE PERSONA
+AICTE Scrutiny Officer
+
+This still feels like a demonstration control.
+
+Replace it with a professional authenticated-user control.
+
+For example:
+
+Officer Name
+Scrutiny Officer
+AICTE
+
+Clicking it should open:
+
+My Profile
+Account & Security
+Help & Support
+Sign Out
+
+Do NOT allow ordinary users to arbitrarily change their regulatory role from this dropdown.
+
+Role is determined by the authenticated account.
+
+==================================================
+5. PRESERVE A DEMONSTRATION ROLE SWITCHER SAFELY
+==================================================
+
+For development/SIH evaluation purposes, role switching may still be useful.
+
+Do NOT completely destroy the existing role-switching capability if it already exists.
+
+Instead:
+
+Move it out of the normal production-facing interface.
+
+It may exist behind:
+
+Development Mode
+Demo Configuration
+Administrator Tools
+
+or another clearly separated non-production control.
+
+Normal officers must not see an obvious "change persona" control.
+
+This allows us to demonstrate different roles without making the production-style UI unrealistic.
+
+==================================================
+6. CREATE AN OFFICER WORKSPACE AFTER LOGIN
+==================================================
+
+After successful login, DO NOT automatically open APP-2026-1042.
+
+Instead open:
+
+OFFICER WORKSPACE
+
+or simply:
+
+DASHBOARD
+
+This becomes the professional operational home screen.
+
+The purpose of this page is:
+
+"What requires this officer's attention today?"
+
+--------------------------------------------------
+WELCOME AREA
+--------------------------------------------------
+
+Display something like:
+
+Welcome back, [Officer Name]
+
+Scrutiny & Verification Workspace
+
+Below it:
+
+"Review assigned applications, pending verifications, clarifications and cases requiring regulatory attention."
+
+Keep this restrained and professional.
+
+Do not make it a marketing hero section.
+
+==================================================
+7. CREATE PRACTICAL WORKLOAD CARDS
+==================================================
+
+Show role-relevant operational metrics such as:
+
+Applications Assigned to Me
+
+Awaiting My Review
+
+Clarifications Received
+
+High Attention Cases
+
+Pending Source Verification
+
+Inspection Recommendations
+
+The exact cards displayed should depend on role where practical.
+
+Do not display unnecessary organization-wide statistics to every officer.
+
+Cards should be clickable and filter the relevant work queue where possible.
+
+==================================================
+8. CREATE "MY APPLICATIONS / ASSIGNED CASES"
+==================================================
+
+The most important part of the officer workspace should be an operational application table.
+
+Create:
+
+Assigned Applications
+
+Columns:
+
+Application ID
+Institution
+AICTE Institution ID
+Application Type
+Submission Date
+Current Stage
+Attention Level
+Assigned Officer
+Last Activity
+Action
+
+Use the EXISTING application dataset.
+
+APP-2026-1042 must appear here.
+
+Aryabhatta Institute of Technology must remain available.
+
+Example:
+
+APP-2026-1042
+Aryabhatta Institute of Technology
+Extension of Approval
+High Attention
+Scrutiny in Progress
+Open Application
+
+Clicking the row or:
+
+OPEN APPLICATION
+
+must open the EXISTING detailed application experience.
+
+Do NOT create a duplicate application-detail system.
+
+Reuse the current application detail functionality.
+
+==================================================
+9. ADD PROFESSIONAL SEARCH AND FILTERING
+==================================================
+
+Above Assigned Applications include:
+
+Search by:
+
+Application ID
+Institution Name
+AICTE Institution ID
+
+Filters:
+
+Application Type
+Current Stage
+Attention Level
+Submission Date
+Pending Action
+Assigned Officer where permitted
+
+Provide:
+
+Clear Filters
+
+Filters must perform visible filtering.
+
+Do not create decorative controls.
+
+==================================================
+10. SEPARATE ORGANIZATION OVERVIEW FROM APPLICATION CONTEXT
+==================================================
+
+The current dashboard mixes:
+
+organization-wide metrics
+officer workload
+application-specific context
+
+Refine this hierarchy.
+
+There should now be three conceptual levels:
+
+LEVEL 1
+Officer Workspace
+
+Shows:
+workload
+assigned cases
+notifications
+pending tasks
+recent activity
+
+LEVEL 2
+Application Workspace
+
+Shows:
+one selected institution/application
+documents
+verification
+compliance
+infrastructure
+AI findings
+officer actions
+audit
+
+LEVEL 3
+Administrative / Analytics Views
+
+Shows:
+organization-wide statistics
+system analytics
+rule configuration
+integrations
+security
+administration
+
+Do NOT duplicate existing pages.
+
+Reorganize navigation/access around existing functionality where possible.
+
+==================================================
+11. APPLICATION WORKSPACE
+==================================================
+
+When an officer selects APP-2026-1042, open the existing detailed PRAMAAN application workflow.
+
+Preserve all existing functionality.
+
+Provide a clear contextual header:
+
+Application APP-2026-1042
+
+Aryabhatta Institute of Technology
+
+Extension of Approval
+
+Current Stage: Preliminary Scrutiny
+
+Attention: High
+
+Assigned Officer: [Officer Name]
+
+Then provide logical navigation/tabs using existing modules where possible:
+
+Summary
+
+Documents
+
+Source Verification
+
+Compliance
+
+Infrastructure
+
+AI-Assisted Findings
+
+Officer Notes
+
+Audit Trail
+
+Do NOT rebuild existing content if equivalent components already exist.
+
+Reuse them.
+
+==================================================
+12. REPLACE DEMO-LIKE TERMINOLOGY
+==================================================
+
+Make the following terminology refinements throughout the normal officer interface.
+
+Change:
+
+"Overview & Command"
+
+to:
+
+"Dashboard"
+
+Change:
+
+"PRAMAAN Command Center"
+
+to:
+
+"Officer Workspace"
+
+or another restrained operational title.
+
+Change:
+
+"AI Findings & Explain"
+
+to:
+
+"AI-Assisted Findings"
+
+Change:
+
+"Attention Queue"
+
+to:
+
+"Review Queue"
+
+Change:
+
+"Trusted Source Hub"
+
+to:
+
+"Source Verification"
+
+Change:
+
+"Infrastructure Intelligence"
+
+to:
+
+"Infrastructure Review"
+
+Change:
+
+"Scrutiny Analytics"
+
+to:
+
+"Analytics & Reports"
+
+Where appropriate.
+
+Do NOT mechanically rename internal code identifiers if doing so risks breaking functionality.
+
+User-facing terminology is the priority.
+
+==================================================
+13. ROLE-BASED NAVIGATION
+==================================================
+
+Make the sidebar/navigation permission-aware.
+
+Do not show every module to every user simply because it exists.
+
+Example:
+
+SCRUTINY OFFICER
+
+Dashboard
+My Applications
+Document Scrutiny
+Source Verification
+Compliance Review
+AI-Assisted Findings
+Review Queue
+Audit Trail
+Reports
+
+VERIFICATION OFFICER
+
+Dashboard
+Assigned Verifications
+Source Verification
+Document Verification
+Pending Checks
+AI-Assisted Findings
+Audit Trail
+Reports
+
+INSPECTION / EXPERT VISIT OFFICER
+
+Dashboard
+Assigned Inspections
+Institution Profile
+Infrastructure Review
+Evidence
+Inspection Observations
+Reports
+Audit Trail
+
+SENIOR / APPROVING AUTHORITY
+
+Dashboard
+Cases for Review
+Escalated Applications
+Inspection Recommendations
+Compliance Summary
+Reports
+Audit Trail
+
+ADMINISTRATOR
+
+System Dashboard
+Users & Roles
+Regulatory Rules
+Integrations
+Security
+Audit
+System Analytics
+Configuration
+
+These are guidelines.
+
+Reuse the project's existing modules instead of creating unnecessary duplicates.
+
+==================================================
+14. KEEP SAHAYAK — MAKE IT CONTEXT-AWARE
+==================================================
+
+Keep Sahayak prominently accessible.
+
+Do NOT remove or reduce Sahayak.
+
+Improve its context model.
+
+When NO application is selected, Sahayak operates in:
+
+OFFICER WORKSPACE CONTEXT
+
+It should understand questions such as:
+
+"Show my high-attention applications."
+
+"Which cases are waiting for clarification?"
+
+"What should I review first?"
+
+"Which source verifications are pending?"
+
+"Summarize my workload."
+
+When an application is selected, Sahayak automatically switches to:
+
+APPLICATION CONTEXT
+
+For example APP-2026-1042.
+
+It should answer:
+
+"Why was this application flagged?"
+
+"Which documents are missing?"
+
+"Which certificate has expired?"
+
+"Show intake inconsistencies."
+
+"What evidence still needs verification?"
+
+"Why is inspection recommended?"
+
+"Summarize unresolved issues."
+
+"What should I review next?"
+
+Sahayak must clearly distinguish:
+
+verified system data
+AI interpretation
+recommendations
+unavailable information
+
+Sahayak must not fabricate missing data.
+
+Its outputs remain advisory.
+
+==================================================
+15. MAKE SAHAYAK USEFUL TO NORMAL AICTE STAFF
+==================================================
+
+Sahayak should NOT answer like a programmer.
+
+Avoid unnecessarily exposing:
+
+JSON
+API terminology
+database terminology
+internal variable names
+developer messages
+raw technical logs
+
+unless the user is an administrator specifically asking for technical information.
+
+Use plain administrative language.
+
+Instead of:
+
+"Validation node returned mismatch status due to historical record comparison."
+
+Prefer:
+
+"The approved intake entered in this application is 120 seats, while the previous institutional record shows 60 seats. Please verify whether an approved intake enhancement exists."
+
+Make answers:
+
+clear
+concise
+evidence-linked
+action-oriented
+professional
+understandable to non-technical staff
+
+==================================================
+16. NOTIFICATIONS
+==================================================
+
+Keep the existing notification icon.
+
+Make notifications operational.
+
+Examples:
+
+"Clarification received for APP-2026-1087."
+
+"Source verification completed for APP-2026-1042."
+
+"Additional document uploaded by institution."
+
+"Application assigned to you."
+
+"Inspection recommendation requires review."
+
+Clicking a notification should navigate to the relevant application or task where practical.
+
+==================================================
+17. RECENT ACTIVITY
+==================================================
+
+Add a small:
+
+Recent Activity
+
+section to the officer workspace.
+
+Examples:
+
+10:42
+APP-2026-1042 assigned for scrutiny.
+
+11:05
+Source verification completed.
+
+11:31
+Clarification received for APP-2026-1087.
+
+12:08
+Infrastructure evidence added to APP-2026-1094.
+
+Use the existing audit/activity architecture if available.
+
+Do not create disconnected duplicate logs.
+
+==================================================
+18. USER SESSION EXPERIENCE
+==================================================
+
+After successful login:
+
+Establish an authenticated session.
+
+If the user refreshes an authenticated page, do not unnecessarily throw them back to login while the valid session exists.
+
+If the user signs out:
+
+clear the session
+return to PRAMAAN login
+
+Protected routes should not be accessible without authentication.
+
+If an unauthenticated user tries to open an internal PRAMAAN route, redirect them to login.
+
+After successful authentication, return them to an appropriate authorized location.
+
+==================================================
+19. AUTHORIZATION IS DIFFERENT FROM AUTHENTICATION
+==================================================
+
+Do not only hide menu items.
+
+Implement permission-aware route/action protection within the practical limits of the project.
+
+For example:
+
+A Scrutiny Officer should not gain Administrator privileges simply by manually entering an admin route.
+
+A normal officer should not be able to configure regulatory rules.
+
+An Inspection Officer should not gain unrestricted user administration.
+
+Unauthorized actions should show a professional message such as:
+
+"You do not have permission to perform this action."
+
+Do not expose sensitive administrative controls merely through frontend hiding.
+
+==================================================
+20. SECURITY CLAIMS MUST BE ACCURATE
+==================================================
+
+Review visible security claims.
+
+Currently PRAMAAN may display:
+
+"AES-256 Encrypted"
+
+Do NOT display specific cryptographic/security claims unless they are actually implemented and supportable.
+
+If AES-256 at-rest encryption is not actually implemented, replace this label with something accurate such as:
+
+"Secure Session"
+
+or another truthful status.
+
+Similarly:
+
+"Audit Logging Enabled"
+
+should only remain if meaningful actions genuinely create audit records.
+
+Do not fake:
+
+government certification
+security certification
+NIC deployment
+MeitY approval
+AICTE deployment
+DigiLocker authorization
+government API access
+production encryption guarantees
+
+PRAMAAN should appear credible because it is carefully designed, not because it makes unsupported claims.
+
+==================================================
+21. AUDIT IMPORTANT OFFICER ACTIONS
+==================================================
+
+Where the existing audit system supports it, record meaningful actions such as:
+
+Login
+
+Logout
+
+Application opened
+
+Document reviewed
+
+Finding acknowledged
+
+Clarification requested
+
+Additional evidence requested
+
+Verification initiated
+
+Inspection recommended
+
+Issue resolved
+
+Report generated
+
+Administrative configuration changed
+
+Each event should retain:
+
+Timestamp
+User
+Role
+Action
+Application/Resource
+Result
+
+Reuse the existing Audit Trail architecture.
+
+==================================================
+22. DO NOT OVERLOAD THE OFFICER DASHBOARD
+==================================================
+
+The officer landing page should prioritize actionable work.
+
+Avoid displaying eight or ten large national-level statistics immediately after login.
+
+Prioritize:
+
+My Work
+Pending Actions
+Assigned Applications
+Important Notifications
+Recent Activity
+
+Organization-wide analytics belong under:
+
+Analytics & Reports
+
+or appropriate senior/administrative dashboards.
+
+==================================================
+23. KEEP THE CURRENT PRAMAAN VISUAL IDENTITY
+==================================================
+
+The current PRAMAAN design is already good.
+
+KEEP:
+
+navy visual identity
+blue accents
+PRAMAAN logo
+government header
+existing professional typography
+existing cards
+existing sidebar concept
+current overall spacing philosophy
+Sahayak button
+validation report capability
+existing regulatory visual language
+
+DO NOT perform a global visual redesign.
+
+Only adjust layouts where necessary to support the new professional workflow.
+
+==================================================
+24. LOGIN PAGE VISUAL DIRECTION
+==================================================
+
+The login page should be premium but restrained.
+
+Suggested structure:
+
+TOP:
+Government context strip
+
+MAIN CONTENT:
+
+LEFT SIDE:
+
+PRAMAAN branding
+
+प्रमाण से विश्वास।
+
+Trust, Backed by Proof.
+
+Institutional Verification & Regulatory Compliance Intelligence Platform
+
+Small professional explanation:
+
+"AI-assisted institutional verification, source authentication and regulatory compliance intelligence for evidence-backed processing."
+
+RIGHT SIDE:
+
+Authorized User Login card
+
+User ID / Official Email
+Password
+Security Verification
+Remember User ID
+
+SIGN IN
+
+Forgot Password?
+Technical Assistance
+
+BOTTOM:
+
+Privacy
+Security
+Accessibility
+Help
+Terms / Appropriate Use
+
+Use restrained Government of India inspired accents where appropriate.
+
+Do NOT overcrowd the page with flags, emblems, animated backgrounds or decorative technology graphics.
+
+==================================================
+25. APPLICATION SELECTION MUST FEEL NATURAL
+==================================================
+
+When the officer clicks:
+
+APP-2026-1042
+
+the transition into the application should feel like opening a case file.
+
+Use a breadcrumb such as:
+
+Dashboard
+/
+My Applications
+/
+APP-2026-1042
+
+Then display the application workspace.
+
+Provide:
+
+Back to My Applications
+
+Do not trap the officer inside an application.
+
+==================================================
+26. VALIDATION REPORT
+==================================================
+
+Keep the existing Validation Report functionality.
+
+However, when no application is selected:
+
+do not display an application-specific validation report button as though a case is already active.
+
+Once an application is selected:
+
+Validation Report
+
+should become available contextually for that application.
+
+==================================================
+27. REMOVE DEFAULT "ACTIVE APPLICATION"
+==================================================
+
+The header should NOT show:
+
+Active Session: APP-2026-1042
+
+immediately after login.
+
+Session and application are different concepts.
+
+When no application is selected, show the authenticated user/session context only.
+
+When an application is selected, display application context separately.
+
+For example:
+
+Current Application
+APP-2026-1042
+
+Do not call the application itself an "Active Session."
+
+==================================================
+28. PRESERVE THE EXISTING DATASET
+==================================================
+
+DO NOT delete or regenerate existing application/institution data.
+
+Use the current data to populate:
+
+Assigned Applications
+Review Queue
+Notifications
+Officer workload
+Application Workspace
+Sahayak context
+
+This is essential.
+
+The same institution/application must remain consistent across all pages.
+
+==================================================
+29. EMPTY STATES
+==================================================
+
+Create professional empty states where required.
+
+Example:
+
+No application selected
+
+"Select an application from My Applications to begin scrutiny."
+
+No notifications:
+
+"No new notifications."
+
+No high-attention cases:
+
+"No high-attention cases currently assigned to you."
+
+Do not show blank cards or broken sections.
+
+==================================================
+30. LOADING AND ERROR STATES
+==================================================
+
+Add restrained professional loading states where necessary.
+
+Examples:
+
+Authenticating...
+
+Loading assigned applications...
+
+Opening application...
+
+Retrieving verification results...
+
+Also provide proper error states.
+
+Example:
+
+"Unable to load application data. Please try again."
+
+Avoid developer-style stack traces in the normal UI.
+
+==================================================
+31. ACCESSIBILITY AND PROFESSIONAL UX
+==================================================
+
+Maintain:
+
+keyboard accessibility
+clear focus states
+accessible contrast
+readable font sizes
+tooltips where technical terminology requires explanation
+responsive behavior
+clear error messages
+logical tab order
+
+The system is primarily desktop-oriented but must remain usable on smaller screens.
+
+==================================================
+32. PRESERVE HUMAN-IN-THE-LOOP GOVERNANCE
+==================================================
+
+Keep the existing principle:
+
+AI findings are advisory decision-support outputs.
+
+Authorized AICTE officials retain final regulatory authority.
+
+Do not introduce:
+
+AI APPROVE
+
+AI REJECT
+
+AUTOMATIC BLACKLIST
+
+FRAUD CONFIRMED
+
+or similar autonomous regulatory actions.
+
+PRAMAAN assists regulatory scrutiny.
+
+It does not replace statutory authority.
+
+==================================================
+33. DO NOT CREATE A MARKETING HOMEPAGE
+==================================================
+
+Important:
+
+Do NOT add a conventional public marketing landing page with:
+
+Features
+Testimonials
+Pricing
+Get Started
+Book Demo
+About Us
+Sales CTA
+
+PRAMAAN is being presented as a regulatory workplace system.
+
+Its entry point should therefore be the secure professional login interface.
+
+==================================================
+34. ARCHITECTURE PRINCIPLE
+==================================================
+
+Conceptually preserve this flow:
+
+Authentication Layer
+↓
+Role & Permission Resolution
+↓
+Officer Workspace
+↓
+Application Assignment / Selection
+↓
+Application Workspace
+↓
+Document Intelligence
+↓
+Cross Verification
+↓
+Source Verification
+↓
+Compliance Engine
+↓
+Infrastructure Review
+↓
+Explainable AI Findings
+↓
+Sahayak
+↓
+Human Officer Action
+↓
+Audit Trail
+↓
+Authorized Regulatory Decision
+
+Do not collapse this into a single dashboard.
+
+==================================================
+35. REGRESSION PROTECTION — CRITICAL
+==================================================
+
+After implementing these changes, perform a complete regression review.
+
+Verify that the following EXISTING functionality still works:
+
+Applications
+
+Institution 360°
+
+Document Intelligence
+
+Source/Trusted Source Verification
+
+Compliance Engine
+
+Infrastructure functionality
+
+AI Findings
+
+Attention/Review Queue
+
+Audit Trail
+
+Integrations
+
+Analytics
+
+Security
+
+Administration
+
+Sahayak
+
+Validation Reports
+
+Search
+
+Filters
+
+Tables
+
+Modals
+
+Navigation
+
+Officer actions
+
+Document processing
+
+Rectification workflows
+
+Notifications
+
+Responsive layouts
+
+Existing synthetic data
+
+Do NOT finish the update if these changes have broken existing functionality.
+
+==================================================
+36. FINAL EXPERIENCE
+==================================================
+
+The final user journey should feel like this:
+
+STEP 1
+
+User opens PRAMAAN.
+
+They see a professional Government/AICTE-context secure login screen.
+
+STEP 2
+
+Authorized user signs in.
+
+STEP 3
+
+PRAMAAN resolves their role and permissions.
+
+STEP 4
+
+Officer Workspace opens.
+
+The officer immediately sees:
+
+assigned work
+pending actions
+important cases
+notifications
+recent activity
+
+STEP 5
+
+Officer opens My Applications.
+
+STEP 6
+
+Officer selects:
+
+APP-2026-1042
+Aryabhatta Institute of Technology
+
+STEP 7
+
+The existing detailed PRAMAAN regulatory environment opens for that application.
+
+STEP 8
+
+The officer reviews:
+
+documents
+source verification
+compliance
+infrastructure evidence
+AI-assisted findings
+historical inconsistencies
+
+STEP 9
+
+Sahayak provides contextual assistance in simple administrative language.
+
+STEP 10
+
+The officer takes an authorized action.
+
+STEP 11
+
+The action is recorded in the audit trail.
+
+STEP 12
+
+The case continues through the appropriate human regulatory workflow.
+
+==================================================
+37. FINAL NON-NEGOTIABLE INSTRUCTION
+==================================================
+
+DO NOT interpret this prompt as:
+
+"Build me a new PRAMAAN website."
+
+Interpret it as:
+
+"Safely extend the EXISTING PRAMAAN application with a professional authentication, authorization, officer workspace and application-selection workflow."
+
+The current project is valuable and must be preserved.
+
+Make the MINIMUM architectural and visual changes necessary to achieve the professional workflow described above.
+
+Reuse before rewriting.
+
+Extend before replacing.
+
+Preserve before redesigning.
+
+The finished application should no longer feel as though APP-2026-1042 was prepared specifically for a demonstration.
+
+It should feel like:
+
+an authorized AICTE officer logs into PRAMAAN,
+sees their assigned regulatory workload,
+opens a real case,
+uses PRAMAAN's verification and compliance intelligence,
+receives assistance from Sahayak,
+takes an accountable human decision-support action,
+and continues their work within a secure, auditable regulatory workflow.
+
+Most importantly:
+
+DO NOT BREAK, REBUILD OR DISTURB THE EXISTING PRAMAAN APPLICATION WHILE IMPLEMENTING THIS UPGRADE.

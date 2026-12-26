@@ -1,0 +1,8 @@
+{
+  "name": "PRAMAAN",
+  "description": "AI-Powered Institutional Application Verification \u0026 Regulatory Compliance Intelligence Platform for AICTE \u0026 Ministry of Education",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

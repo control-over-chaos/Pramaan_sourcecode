@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 76" width="340" height="76" fill="none">
+  <!-- Background with subtle crisp border -->
+  <rect width="340" height="76" rx="8" fill="#FFFFFF"/>
+  <rect x="0.5" y="0.5" width="339" height="75" rx="7.5" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Left Emblem Icon -->
+  <g transform="translate(14, 11)">
+    <!-- Base geometric shield / seal badge -->
+    <rect x="0" y="0" width="54" height="54" rx="12" fill="#0F172A"/>
+    <rect x="1" y="1" width="52" height="52" rx="11" stroke="#334155" stroke-width="1"/>
+    
+    <!-- Tricolor accent arc -->
+    <path d="M 8 16 A 19 19 0 0 1 46 16" stroke="#EA580C" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <path d="M 12 44 A 19 19 0 0 0 42 44" stroke="#16A34A" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+
+    <!-- Central Verification Dharma / Ashoka Chakra Motif -->
+    <circle cx="27" cy="27" r="13" stroke="#38BDF8" stroke-width="1.8" fill="#1E293B"/>
+    <circle cx="27" cy="27" r="3" fill="#38BDF8"/>
+    
+    <!-- 12 Radiating Spokes -->
+    <line x1="27" y1="14" x2="27" y2="40" stroke="#38BDF8" stroke-width="1" opacity="0.8"/>
+    <line x1="14" y1="27" x2="40" y2="27" stroke="#38BDF8" stroke-width="1" opacity="0.8"/>
+    <line x1="18" y1="18" x2="36" y2="36" stroke="#38BDF8" stroke-width="1" opacity="0.8"/>
+    <line x1="18" y1="36" x2="36" y2="18" stroke="#38BDF8" stroke-width="1" opacity="0.8"/>
+    
+    <!-- Precision Checkmark / Verification Stamp -->
+    <path d="M 21 27 L 25 31 L 34 21" stroke="#F8FAFC" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Typography Block -->
+  <!-- Main Name: PRAMAAN -->
+  <text x="80" y="32" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-weight="800" font-size="22" fill="#0F172A" letter-spacing="1.2">PRAMAAN</text>
+
+  <!-- Sanskrit / Hindi Tagline: प्रमाण से विश्वास। -->
+  <text x="81" y="47" font-family="'DM Sans', 'Noto Sans Devanagari', system-ui, sans-serif" font-weight="600" font-size="11.5" fill="#C2410C" letter-spacing="0.3">प्रमाण से विश्वास।</text>
+  
+  <text x="176" y="46" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="400" font-size="11" fill="#94A3B8">·</text>
+
+  <!-- English Tagline: Trust, Backed by Proof. -->
+  <text x="186" y="47" font-family="'Plus Jakarta Sans', system-ui, sans-serif" font-weight="600" font-size="11" fill="#334155" letter-spacing="0.2">Trust, Backed by Proof.</text>
+
+  <!-- Institutional Descriptor Strip -->
+  <text x="81" y="62" font-family="'JetBrains Mono', 'Segoe UI Mono', monospace" font-size="8.5" font-weight="500" fill="#64748B" letter-spacing="0.4">AICTE REGULATORY COMPLIANCE INTELLIGENCE</text>
+</svg>

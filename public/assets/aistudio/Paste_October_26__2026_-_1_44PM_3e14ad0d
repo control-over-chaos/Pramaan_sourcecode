@@ -1,0 +1,2219 @@
+# PRAMAAN — MASTER UX ENHANCEMENT PROMPT
+
+You are improving my EXISTING, WORKING PRAMAAN web application.
+
+This is NOT a redesign.
+
+This is NOT a rebuild.
+
+This is NOT a new website.
+
+This is NOT permission to replace the existing application architecture or visual identity.
+
+The current PRAMAAN application already has a UI/design that I want to KEEP.
+
+Your task is to improve the USER EXPERIENCE, WORKFLOW EFFICIENCY, EXPLAINABILITY, NAVIGATION, CASE MANAGEMENT, DOCUMENT REVIEW EXPERIENCE, SAHAYAK EXPERIENCE, ACCESSIBILITY, AND OFFICER PRODUCTIVITY WITHOUT DISTURBING THE EXISTING WEBSITE.
+
+==================================================
+0. ABSOLUTE NON-DESTRUCTIVE RULE
+==================================================
+
+Treat the current PRAMAAN application as the SOURCE OF TRUTH.
+
+BEFORE WRITING CODE:
+
+Inspect the current project and understand:
+
+- routes
+- layouts
+- components
+- authentication
+- authorization
+- state management
+- existing application data
+- institution data
+- document data
+- Sahayak
+- audit trail
+- notifications
+- verification workflows
+- compliance workflows
+- application-detail screens
+- reports
+- tables
+- filters
+- APIs/server actions
+- database/storage
+- styling system
+- responsive behavior
+
+Then EXTEND what exists.
+
+DO NOT rebuild working functionality merely because another implementation appears cleaner.
+
+Use this priority:
+
+REUSE
+→ EXTEND
+→ ENHANCE
+→ CREATE ONLY WHEN NECESSARY
+
+Never:
+
+REBUILD
+→ DUPLICATE
+→ REPLACE
+
+unless technically unavoidable.
+
+==================================================
+1. LOCK THE CURRENT VISUAL DESIGN
+==================================================
+
+The existing PRAMAAN visual identity is approved.
+
+KEEP:
+
+- PRAMAAN logo
+- PRAMAAN name
+- प्रमाण से विश्वास।
+- Trust, Backed by Proof.
+- existing government header
+- current navy/blue visual language
+- current typography style
+- current sidebar concept
+- current cards
+- current buttons
+- current spacing philosophy
+- current border radius system
+- current icon language
+- current overall page width
+- current dashboard visual hierarchy
+- current professional government-enterprise appearance
+- Sahayak branding
+- existing responsive design philosophy
+
+DO NOT:
+
+- change the entire color palette
+- create a new theme
+- replace the sidebar
+- introduce glassmorphism
+- introduce cyberpunk styling
+- add excessive gradients
+- add unnecessary animations
+- create a marketing-style interface
+- create oversized decorative hero sections
+- redesign every card
+- replace the logo
+- change PRAMAAN branding
+- turn this into a generic SaaS dashboard
+
+Any new component must visually look as if it has ALWAYS belonged to the existing PRAMAAN system.
+
+==================================================
+2. CORE UX PRINCIPLE
+==================================================
+
+Every important PRAMAAN screen should allow an AICTE officer to understand within approximately five seconds:
+
+1. WHERE AM I?
+2. WHICH APPLICATION/INSTITUTION AM I WORKING ON?
+3. WHAT REQUIRES MY ATTENTION?
+4. WHY DOES IT REQUIRE ATTENTION?
+5. WHAT SHOULD I DO NEXT?
+
+Use this principle throughout the application.
+
+PRAMAAN should reduce cognitive load.
+
+Do not simply display more information.
+
+Display the RIGHT information at the RIGHT time.
+
+==================================================
+3. CREATE A "TODAY'S WORK" EXPERIENCE
+==================================================
+
+Enhance the authenticated Officer Workspace.
+
+Do NOT replace the existing dashboard.
+
+Enhance it so that the first screen answers:
+
+"What requires my attention today?"
+
+Create a compact:
+
+TODAY'S WORK
+
+section.
+
+Possible cards:
+
+Assigned to Me
+Awaiting My Review
+Clarifications Received
+High Attention
+Source Verification Pending
+Inspection Recommendations
+
+Use REAL EXISTING PROJECT DATA wherever available.
+
+Cards must be actionable.
+
+Example:
+
+Clicking:
+
+High Attention — 2
+
+should filter/open the relevant cases.
+
+Do not create decorative cards that do nothing.
+
+==================================================
+4. ADD "CONTINUE LAST CASE"
+==================================================
+
+Create a compact:
+
+CONTINUE LAST CASE
+
+component for returning authenticated officers.
+
+Example:
+
+APP-2026-1042
+
+Aryabhatta Institute of Technology
+
+Extension of Approval
+
+Last visited:
+Document Scrutiny
+
+Button:
+
+CONTINUE REVIEW
+
+When clicked, return the officer to the appropriate application/workflow.
+
+Store this using the project's existing session/user-state architecture where practical.
+
+If no previous case exists, do not display a broken component.
+
+==================================================
+5. CREATE "MY TASKS"
+==================================================
+
+Applications and tasks are NOT the same.
+
+Create a professional:
+
+MY TASKS
+
+experience.
+
+Tasks represent specific actions requiring officer attention.
+
+Examples:
+
+Review expired Building Safety Certificate
+
+Verify approved intake mismatch
+
+Review institution clarification
+
+Check source verification response
+
+Review infrastructure evidence
+
+Acknowledge potential duplicate document
+
+Review inspection recommendation
+
+Each task should contain:
+
+Task
+Application ID
+Institution
+Category
+Priority
+Status
+Created/Updated
+Action
+
+Example:
+
+Review intake mismatch
+APP-2026-1042
+Aryabhatta Institute
+Source Verification
+High
+Pending
+OPEN
+
+Use existing application/finding data to derive tasks wherever practical.
+
+Do not create an unrelated second dataset.
+
+==================================================
+6. APPLICATION PROGRESS TRACKER
+==================================================
+
+At the top of every application workspace, create a clear workflow progress tracker.
+
+Example:
+
+Application Submitted
+✓
+
+Completeness Check
+✓
+
+Document Scrutiny
+●
+
+Source Verification
+○
+
+Compliance Review
+○
+
+Officer Review
+○
+
+The tracker should communicate:
+
+COMPLETED
+CURRENT
+PENDING
+NEEDS ATTENTION
+
+Do not make the tracker overly colorful.
+
+Use the existing PRAMAAN visual system.
+
+Clicking a stage may navigate to that stage where appropriate.
+
+The tracker should reflect actual application state.
+
+Do not display fake progress unrelated to application data.
+
+==================================================
+7. PERSISTENT CASE CONTEXT
+==================================================
+
+When an officer enters an application, maintain a compact persistent case context header.
+
+Display:
+
+Application ID
+
+Institution Name
+
+Application Type
+
+Current Stage
+
+Attention Level
+
+Assigned Officer
+
+Example:
+
+APP-2026-1042
+Aryabhatta Institute of Technology
+
+Extension of Approval
+
+Stage:
+Document Scrutiny
+
+Attention:
+High
+
+Assigned:
+[Officer Name]
+
+This context should remain visible appropriately while navigating within the application.
+
+Do NOT make it huge.
+
+It should be a compact professional case strip.
+
+The officer should NEVER wonder:
+
+"Which application am I currently reviewing?"
+
+==================================================
+8. ADD BREADCRUMBS
+==================================================
+
+Add professional breadcrumbs throughout internal workflows.
+
+Example:
+
+Dashboard
+/
+My Applications
+/
+APP-2026-1042
+/
+Source Verification
+
+Another:
+
+Dashboard
+/
+My Tasks
+/
+Review Intake Mismatch
+
+Breadcrumbs must be functional.
+
+They should preserve context where possible.
+
+==================================================
+9. PRESERVE LIST STATE
+==================================================
+
+This is important.
+
+Suppose an officer:
+
+opens My Applications
+→ searches "Delhi"
+→ filters High Attention
+→ sorts by Submission Date
+→ opens APP-2026-1042
+→ presses Back
+
+The officer should return to the SAME:
+
+search
+filters
+sorting
+page
+
+Do not reset the entire application list unnecessarily.
+
+Preserve work context.
+
+==================================================
+10. IMPROVE SIDEBAR INFORMATION ARCHITECTURE
+==================================================
+
+DO NOT visually redesign the sidebar.
+
+Improve its information architecture.
+
+The sidebar should not overwhelm normal officers with every technical module.
+
+For standard scrutiny officers, prioritize:
+
+Dashboard
+
+My Applications
+
+My Tasks
+
+Review Queue
+
+Reports
+
+When an application is opened, application-specific functionality can appear contextually.
+
+Examples:
+
+Application Summary
+Documents
+Source Verification
+Compliance
+Infrastructure
+AI-Assisted Findings
+Officer Notes
+Audit Trail
+
+Administrative modules should remain permission-controlled.
+
+Do not delete existing modules.
+
+Reorganize visibility based on role/context.
+
+==================================================
+11. APPLICATION CASE SUMMARY
+==================================================
+
+When an officer first opens an application, provide a concise:
+
+CASE SUMMARY
+
+Example:
+
+12 Documents Submitted
+
+9 Verified
+
+1 Expired
+
+1 Mismatch
+
+1 Verification Pending
+
+3 Findings Requiring Attention
+
+Attention Level:
+HIGH
+
+Current Stage:
+Document Scrutiny
+
+Then provide:
+
+RECOMMENDED REVIEW ORDER
+
+Example:
+
+1. Building Safety Certificate — Expired
+2. Approved Intake — Historical mismatch
+3. Infrastructure Evidence — Additional evidence recommended
+
+The officer should understand the application BEFORE opening individual documents.
+
+==================================================
+12. PROGRESSIVE DISCLOSURE
+==================================================
+
+Do NOT display every technical detail simultaneously.
+
+Use progressive disclosure.
+
+Example:
+
+Initial view:
+
+APPROVED INTAKE
+Mismatch Detected
+
+Current Application:
+120
+
+Previous Record:
+60
+
+[View Evidence]
+
+Only after clicking View Evidence should the officer see:
+
+source
+record dates
+confidence
+comparison details
+audit references
+verification history
+
+Keep initial screens clean.
+
+Technical depth should remain available.
+
+Do not remove information.
+
+Organize it intelligently.
+
+==================================================
+13. STANDARDIZE FINDING CARDS
+==================================================
+
+Every PRAMAAN AI-assisted finding should follow ONE predictable structure.
+
+Create/reuse a standardized component.
+
+Structure:
+
+FINDING
+
+WHAT WAS DETECTED?
+
+WHY DOES IT MATTER?
+
+EVIDENCE
+
+SOURCE
+
+CONFIDENCE
+
+ATTENTION LEVEL
+
+RECOMMENDED NEXT ACTION
+
+OFFICER ACTIONS
+
+Example:
+
+Finding:
+Approved Intake Mismatch
+
+What was detected:
+Current application reports 120 seats.
+
+Evidence:
+Current Application → 120
+Previous AICTE Record → 60
+
+Why it matters:
+The submitted intake differs from the available historical record.
+
+Confidence:
+High — 99%
+
+Attention:
+High
+
+Recommended Action:
+Verify whether an authorized intake enhancement exists.
+
+Actions:
+
+View Evidence
+Request Clarification
+Send for Verification
+Mark Resolved
+
+Do not accuse institutions of wrongdoing.
+
+==================================================
+14. SEPARATE CONFIDENCE FROM SEVERITY
+==================================================
+
+This is essential.
+
+AI CONFIDENCE and REGULATORY ATTENTION are different concepts.
+
+Do NOT treat:
+
+95% AI Confidence
+
+as automatically:
+
+Critical Risk
+
+Display them separately.
+
+Example:
+
+Confidence:
+High (95%)
+
+Attention Level:
+Medium
+
+Provide explanations where necessary.
+
+==================================================
+15. STANDARDIZE STATUS TERMINOLOGY
+==================================================
+
+Create one consistent status vocabulary across PRAMAAN.
+
+Preferred statuses:
+
+VERIFIED
+
+PENDING
+
+NEEDS REVIEW
+
+MISMATCH DETECTED
+
+EXPIRED
+
+SOURCE UNAVAILABLE
+
+ADDITIONAL EVIDENCE REQUIRED
+
+MANUAL VERIFICATION REQUIRED
+
+RESOLVED
+
+NOT APPLICABLE
+
+Avoid having different pages use different words for the same condition.
+
+Do not rely on color alone.
+
+Always combine:
+
+icon
++
+text
++
+accessible styling
+
+==================================================
+16. EVERY WARNING MUST HAVE A NEXT ACTION
+==================================================
+
+PRAMAAN should never merely tell the officer:
+
+"Something is wrong."
+
+It should answer:
+
+"What can I do?"
+
+Example:
+
+Building Safety Certificate
+EXPIRED
+
+Available actions:
+
+VIEW DOCUMENT
+
+REQUEST UPDATED DOCUMENT
+
+SEND FOR VERIFICATION
+
+ADD OFFICER NOTE
+
+Similarly:
+
+Source Unavailable
+
+should provide:
+
+RETRY VERIFICATION
+
+SEND FOR MANUAL VERIFICATION
+
+CONTINUE REVIEW
+
+Do not create dead-end warnings.
+
+==================================================
+17. DOCUMENT REVIEW SPLIT VIEW
+==================================================
+
+Create/enhance the document review experience using a professional split-view.
+
+LEFT:
+
+Original uploaded document/PDF/image.
+
+RIGHT:
+
+Document Type
+
+Extracted Fields
+
+Verification Status
+
+Source Verification
+
+Potential Issues
+
+Officer Notes
+
+Actions
+
+Example:
+
+Fire Safety Certificate
+
+Certificate Number:
+FSC/DL/2026/48291
+
+Issuing Authority:
+Delhi Fire Service
+
+Issue Date:
+12 March 2026
+
+Expiry:
+11 March 2027
+
+Extraction Confidence:
+98.4%
+
+Verification:
+Verified
+
+Actions:
+
+View Extraction
+View Source Verification
+Add Note
+Request Clarification
+
+Do NOT rebuild existing document processing.
+
+Reuse the current document data and processing pipeline.
+
+==================================================
+18. EVIDENCE HIGHLIGHTING
+==================================================
+
+Where technically practical:
+
+When an officer clicks an extracted field such as:
+
+Expiry Date
+
+highlight or navigate to the corresponding evidence location in the document viewer.
+
+Example:
+
+Right panel:
+
+Expiry Date:
+11 March 2027
+
+Click
+
+→
+
+left PDF/document viewer highlights or navigates to the relevant location.
+
+If exact coordinate-level highlighting is not available in the current implementation, implement the best safe approximation rather than pretending it works.
+
+==================================================
+19. CREATE AN "EVIDENCE CHAIN"
+==================================================
+
+For significant findings, create a visual evidence chain.
+
+Example:
+
+Institution Submission
+120 seats
+
+↓
+
+Extracted Application Value
+120
+
+↓
+
+Previous Institutional Record
+60
+
+↓
+
+Comparison
+Mismatch
+
+↓
+
+PRAMAAN Finding
+Verification Required
+
+↓
+
+Officer Action
+Check intake enhancement approval
+
+Another:
+
+Uploaded Certificate
+
+↓
+
+Certificate Number Extracted
+
+↓
+
+QR / Source Verification
+
+↓
+
+Source Record
+
+↓
+
+Comparison Result
+
+↓
+
+Officer Review
+
+The evidence chain should demonstrate explainability.
+
+Keep it professional and compact.
+
+==================================================
+20. ADD "WHY AM I SEEING THIS?"
+==================================================
+
+Every important AI-generated finding should provide:
+
+WHY AM I SEEING THIS?
+
+or:
+
+WHY WAS THIS FLAGGED?
+
+Clicking it should show:
+
+records compared
+
+specific values
+
+verification source
+
+relevant configured requirement
+
+reason for attention
+
+confidence
+
+recommended action
+
+This should make PRAMAAN transparent rather than opaque.
+
+==================================================
+21. SAHAYAK — CONTEXTUAL SIDE PANEL
+==================================================
+
+Do NOT remove Sahayak.
+
+Do NOT redesign its identity.
+
+Enhance its UX.
+
+Prefer a collapsible right-side assistant drawer/panel that does not unnecessarily cover the entire officer workspace.
+
+Sahayak must automatically understand:
+
+current user role
+
+current page
+
+current application
+
+current institution
+
+selected document where appropriate
+
+current findings
+
+current compliance issues
+
+current verification status
+
+Do not require the officer to repeatedly explain which application they are viewing.
+
+==================================================
+22. SAHAYAK QUICK ACTIONS
+==================================================
+
+When an application is open, provide contextual quick actions such as:
+
+SUMMARIZE CASE
+
+EXPLAIN FLAGS
+
+SHOW MISSING DOCUMENTS
+
+SHOW UNRESOLVED ISSUES
+
+WHAT SHOULD I REVIEW NEXT?
+
+SHOW SOURCE VERIFICATION ISSUES
+
+EXPLAIN INSPECTION RECOMMENDATION
+
+DRAFT CLARIFICATION REQUEST
+
+When no application is open:
+
+SUMMARIZE MY WORKLOAD
+
+SHOW HIGH-ATTENTION CASES
+
+SHOW PENDING CLARIFICATIONS
+
+SHOW PENDING VERIFICATIONS
+
+WHAT SHOULD I REVIEW FIRST?
+
+Do not overload the panel.
+
+Show a small number of relevant suggestions.
+
+==================================================
+23. SAHAYAK MUST LINK TO EVIDENCE
+==================================================
+
+This is a major requirement.
+
+Sahayak must not simply make claims.
+
+When Sahayak says:
+
+"The Building Safety Certificate has expired."
+
+provide a contextual evidence action such as:
+
+View Evidence
+→ Building Safety Certificate
+→ Expiry Date
+
+When it says:
+
+"Approved intake differs from the historical record."
+
+provide:
+
+View Comparison
+
+The officer should be able to move directly from:
+
+AI explanation
+
+to:
+
+underlying evidence.
+
+==================================================
+24. SAHAYAK LANGUAGE STYLE
+==================================================
+
+Sahayak is intended for ordinary AICTE employees, not programmers.
+
+Do NOT expose technical implementation language unless specifically requested by an administrator.
+
+Avoid:
+
+JSON
+internal API responses
+database terminology
+variable names
+developer logs
+stack traces
+technical model terminology
+
+Prefer:
+
+"The current application reports an approved intake of 120 seats, while the previous institutional record shows 60. Please verify whether an approved intake enhancement exists."
+
+rather than:
+
+"Cross-validation node returned mismatch=true for intake field."
+
+Sahayak should be:
+
+clear
+professional
+concise
+evidence-linked
+administrative
+action-oriented
+
+==================================================
+25. SAHAYAK DRAFTING — HUMAN CONFIRMATION REQUIRED
+==================================================
+
+Allow Sahayak to assist with drafting:
+
+Clarification Request
+
+Additional Evidence Request
+
+Case Summary
+
+Officer Note
+
+Deficiency Summary
+
+Inspection Rationale
+
+But Sahayak must NOT automatically send or finalize regulatory communications.
+
+Workflow:
+
+Officer asks Sahayak
+
+↓
+
+Sahayak drafts
+
+↓
+
+Officer reviews
+
+↓
+
+Officer edits if needed
+
+↓
+
+Officer confirms
+
+↓
+
+System sends/saves
+
+↓
+
+Audit event created
+
+Human confirmation remains mandatory.
+
+==================================================
+26. OFFICER NOTES
+==================================================
+
+Create/enhance an:
+
+OFFICER NOTES
+
+panel for applications.
+
+Each note should contain:
+
+Author
+
+Role
+
+Timestamp
+
+Note
+
+Visibility where applicable
+
+Examples:
+
+Internal Note
+
+Review Observation
+
+Verification Comment
+
+Keep officer-authored observations visually distinct from:
+
+AI findings
+
+institution submissions
+
+system events
+
+==================================================
+27. SAVE & CONTINUE LATER
+==================================================
+
+Officers may not finish an application in one session.
+
+Provide:
+
+SAVE & CONTINUE LATER
+
+or equivalent behavior.
+
+Store appropriate review progress.
+
+When the officer returns:
+
+show the last stage
+
+last document reviewed
+
+pending tasks
+
+unresolved findings
+
+Do not make the officer restart unnecessarily.
+
+==================================================
+28. GLOBAL SEARCH
+==================================================
+
+Enhance search into a useful global PRAMAAN search.
+
+Allow authorized users to search, where data exists, by:
+
+Application ID
+
+Institution Name
+
+AICTE Institution ID
+
+Certificate Number
+
+Document Reference Number
+
+Do not expose information the current user is unauthorized to access.
+
+Search results should clearly indicate type:
+
+APPLICATION
+
+INSTITUTION
+
+DOCUMENT
+
+VERIFICATION
+
+Clicking a result should navigate to the relevant location.
+
+==================================================
+29. SAVED FILTERS / QUICK VIEWS
+==================================================
+
+Officers repeatedly use similar filters.
+
+Create useful quick views such as:
+
+Assigned to Me
+
+High Attention
+
+Awaiting Clarification
+
+Clarification Received
+
+Source Verification Pending
+
+Additional Evidence Required
+
+Inspection Recommended
+
+Recently Updated
+
+Allow saved custom filters if technically practical.
+
+Do not create excessive complexity.
+
+==================================================
+30. TABLE UX
+==================================================
+
+Improve existing tables without redesigning them.
+
+Where appropriate add:
+
+sticky headers
+
+sortable columns
+
+pagination
+
+page size selection
+
+clear filters
+
+search
+
+row hover
+
+consistent status badges
+
+appropriate export
+
+preserved state
+
+loading states
+
+empty states
+
+Do not create horizontally unusable tables.
+
+Prioritize the columns officers actually need.
+
+==================================================
+31. NOTIFICATION CENTER
+==================================================
+
+Improve the existing notification system.
+
+Categorize notifications:
+
+ACTION REQUIRED
+
+UPDATE
+
+SYSTEM
+
+Examples:
+
+ACTION REQUIRED
+Clarification received for APP-2026-1087.
+
+UPDATE
+Source verification completed for APP-2026-1042.
+
+ACTION REQUIRED
+Additional evidence submitted.
+
+SYSTEM
+Your report export is ready.
+
+Notifications should link to the relevant context.
+
+Do not turn every automated event into a notification.
+
+Avoid notification fatigue.
+
+==================================================
+32. RECENT ACTIVITY
+==================================================
+
+Add/enhance:
+
+RECENT ACTIVITY
+
+on the officer workspace.
+
+Use existing audit/activity data.
+
+Example:
+
+10:42
+APP-2026-1042 opened.
+
+11:05
+Source verification completed.
+
+11:31
+Clarification received for APP-2026-1087.
+
+12:08
+Officer note added.
+
+Clicking relevant activity should navigate to the case.
+
+==================================================
+33. CONFIRMATION FOR HIGH-IMPACT ACTIONS
+==================================================
+
+High-impact officer actions should require confirmation.
+
+Examples:
+
+Recommend Inspection
+
+Escalate Case
+
+Mark Finding Resolved
+
+Approve Validation Stage
+
+Send Clarification Request
+
+Before completing:
+
+show what will happen
+
+request a reason where appropriate
+
+allow Cancel
+
+allow Confirm
+
+Do NOT add confirmation dialogs to harmless navigation.
+
+==================================================
+34. UNDO LOW-RISK ACTIONS
+==================================================
+
+For appropriate low-risk actions, prefer:
+
+action performed
++
+temporary toast
++
+UNDO
+
+Example:
+
+Notification marked as read.
+
+UNDO
+
+Do not use this for major regulatory actions.
+
+==================================================
+35. LOADING EXPERIENCE
+==================================================
+
+Use professional loading states.
+
+Prefer skeletons for:
+
+tables
+
+case summaries
+
+document metadata
+
+dashboard cards
+
+Avoid excessive full-page spinners.
+
+Examples:
+
+Loading assigned applications...
+
+Retrieving verification results...
+
+Opening document...
+
+Loading case summary...
+
+The layout should remain visually stable while loading.
+
+==================================================
+36. EMPTY STATES
+==================================================
+
+Never show blank sections.
+
+Examples:
+
+No assigned applications:
+
+"No applications are currently assigned to you."
+
+No high-attention cases:
+
+"No high-attention cases currently require your review."
+
+No pending verification:
+
+"No source verifications are currently pending."
+
+No application selected:
+
+"Select an application from My Applications to begin review."
+
+Empty states should be useful and calm.
+
+==================================================
+37. ERROR STATES
+==================================================
+
+Do not expose raw technical errors to normal officers.
+
+Instead of:
+
+500 INTERNAL_SERVER_ERROR
+
+show:
+
+"We couldn't load this application. Please try again."
+
+Where appropriate provide:
+
+TRY AGAIN
+
+RETURN TO APPLICATIONS
+
+If source verification fails:
+
+"Verification source is currently unavailable. No adverse inference has been made."
+
+Actions:
+
+RETRY
+
+SEND FOR MANUAL VERIFICATION
+
+Do not treat technical failure as institutional non-compliance.
+
+==================================================
+38. KEYBOARD AND PRODUCTIVITY UX
+==================================================
+
+Where practical, support professional keyboard productivity.
+
+Examples:
+
+/ → Focus Search
+
+Esc → Close drawer/modal
+
+Do not make keyboard shortcuts mandatory.
+
+Provide tooltips/discoverability.
+
+Maintain normal mouse/touch operation.
+
+==================================================
+39. ACCESSIBILITY
+==================================================
+
+Maintain or improve:
+
+keyboard navigation
+
+visible focus states
+
+accessible contrast
+
+semantic labels
+
+screen-reader-friendly form labels
+
+logical tab order
+
+appropriate ARIA attributes
+
+readable font sizes
+
+icons accompanied by accessible labels
+
+status information not communicated by color alone
+
+Do not sacrifice accessibility for visual polish.
+
+==================================================
+40. REVIEW BEFORE STAGE COMPLETION
+==================================================
+
+Before an application leaves an important scrutiny/review stage, show a:
+
+REVIEW BEFORE CONTINUING
+
+summary.
+
+Include:
+
+Documents Reviewed
+
+Documents Pending
+
+Source Verification Pending
+
+Unresolved Findings
+
+Compliance Issues
+
+Clarifications Requested
+
+Clarifications Received
+
+Infrastructure Concerns
+
+Officer Notes
+
+Inspection Recommendation
+
+Then provide the appropriate authorized next action.
+
+Example:
+
+COMPLETE SCRUTINY STAGE
+
+or:
+
+SEND FOR VERIFICATION
+
+or:
+
+REQUEST ADDITIONAL EVIDENCE
+
+depending on workflow.
+
+Do not allow AI to make the final regulatory decision.
+
+==================================================
+41. WORKFLOW CONTINUITY
+==================================================
+
+When an officer takes an action:
+
+update the relevant application
+
+update My Tasks
+
+update Review Queue
+
+update notifications if appropriate
+
+create audit event
+
+update Sahayak context
+
+update progress tracker
+
+Do not let different pages display conflicting states.
+
+Example:
+
+If a clarification is received and reviewed:
+
+My Tasks should update.
+
+Application status should update.
+
+Notification should update.
+
+Audit trail should record the event.
+
+Sahayak should no longer say the clarification is pending.
+
+Consistency is critical.
+
+==================================================
+42. SINGLE SOURCE OF TRUTH
+==================================================
+
+Do NOT create disconnected fake data for each new UX feature.
+
+The same application data must drive:
+
+Officer Workspace
+
+My Applications
+
+My Tasks
+
+Case Summary
+
+Progress Tracker
+
+Document Review
+
+Source Verification
+
+Compliance
+
+AI-Assisted Findings
+
+Sahayak
+
+Notifications
+
+Reports
+
+Audit Trail
+
+If APP-2026-1042 has one expired certificate, every relevant module should consistently reflect that fact.
+
+==================================================
+43. ROLE-AWARE UX
+==================================================
+
+Different roles should receive different emphasis.
+
+Scrutiny Officer:
+applications, documents, deficiencies, clarifications.
+
+Verification Officer:
+verification sources, mismatches, pending checks.
+
+Inspection Officer:
+infrastructure, evidence, inspection observations.
+
+Senior Authority:
+escalated cases, summaries, unresolved issues, recommendations.
+
+Administrator:
+users, permissions, rules, integrations, security, audit.
+
+Do not create entirely separate websites.
+
+Use the existing PRAMAAN architecture with permission-aware experiences.
+
+==================================================
+44. RESPONSIVE BEHAVIOR
+==================================================
+
+PRAMAAN remains desktop-first.
+
+However, maintain responsive behavior.
+
+On smaller screens:
+
+collapse sidebar appropriately
+
+avoid horizontal overflow
+
+make tables usable
+
+allow Sahayak drawer to adapt
+
+keep application context accessible
+
+preserve important actions
+
+Do not destroy desktop efficiency merely to optimize mobile.
+
+==================================================
+45. MICRO-INTERACTIONS
+==================================================
+
+Use restrained micro-interactions only where they improve understanding.
+
+Examples:
+
+subtle hover state
+
+selected row state
+
+success toast
+
+loading transition
+
+drawer animation
+
+progress update
+
+Avoid:
+
+glowing cards
+
+continuous animation
+
+dramatic page transitions
+
+decorative motion
+
+The interface should feel stable and serious.
+
+==================================================
+46. REPORT UX
+==================================================
+
+Keep existing Validation Report functionality.
+
+Enhance report generation workflow.
+
+Before generation, allow officers to review:
+
+Application Summary
+
+Verification Results
+
+Compliance Findings
+
+Potential Anomalies
+
+Infrastructure Findings
+
+Officer Notes
+
+Pending Issues
+
+Audit References
+
+Then:
+
+GENERATE VALIDATION REPORT
+
+Report should clearly separate:
+
+System-extracted information
+
+Verification results
+
+AI-assisted findings
+
+Officer observations
+
+Recommended actions
+
+Final human decisions
+
+Keep the advisory disclaimer.
+
+==================================================
+47. EXPLAINABILITY LANGUAGE
+==================================================
+
+Avoid unexplained AI jargon.
+
+Instead of:
+
+"Anomaly score: 0.84"
+
+prefer:
+
+"Potential inconsistency detected"
+
+with:
+
+WHY?
+
+EVIDENCE
+
+SOURCE
+
+CONFIDENCE
+
+RECOMMENDED ACTION
+
+Technical metrics can remain available under advanced details if useful.
+
+==================================================
+48. DO NOT OVER-AUTOMATE
+==================================================
+
+PRAMAAN should assist officers, not remove them.
+
+AI may:
+
+extract
+
+compare
+
+summarize
+
+prioritize
+
+explain
+
+draft
+
+recommend
+
+AI must NOT autonomously:
+
+approve
+
+reject
+
+blacklist
+
+accuse
+
+finalize inspection findings
+
+send major regulatory communication without confirmation
+
+make statutory decisions
+
+Human-in-the-loop governance remains mandatory.
+
+==================================================
+49. DO NOT ADD FEATURES JUST FOR APPEARANCE
+==================================================
+
+Every new UX element must answer:
+
+Does this help the officer understand something?
+
+Does this reduce clicks?
+
+Does this reduce searching?
+
+Does this reduce repetitive work?
+
+Does this make evidence easier to verify?
+
+Does this make an AI finding easier to understand?
+
+Does this make an action safer?
+
+If the answer is NO:
+
+do not add it.
+
+==================================================
+50. PERFORMANCE
+==================================================
+
+Do not sacrifice application performance for UX additions.
+
+Avoid unnecessary:
+
+large dependencies
+
+duplicate API calls
+
+full-page rerenders
+
+huge animations
+
+unnecessary network requests
+
+duplicate state
+
+Optimize:
+
+table rendering
+
+document viewer loading
+
+Sahayak drawer
+
+search
+
+filters
+
+application navigation
+
+Use lazy loading where appropriate.
+
+==================================================
+51. REGRESSION PROTECTION
+==================================================
+
+THIS IS CRITICAL.
+
+After implementation, test the entire existing PRAMAAN application.
+
+Verify:
+
+Login
+
+Logout
+
+Authentication
+
+Authorization
+
+Officer Workspace
+
+Applications
+
+Application Details
+
+Institution 360°
+
+Document Intelligence
+
+Document Upload
+
+OCR/extraction simulation
+
+Source Verification
+
+Compliance Engine
+
+Infrastructure Review
+
+AI-Assisted Findings
+
+Review Queue
+
+Audit Trail
+
+Integrations
+
+Analytics
+
+Security
+
+Administration
+
+Sahayak
+
+Validation Reports
+
+Notifications
+
+Search
+
+Filters
+
+Tables
+
+Modals
+
+Role-aware navigation
+
+Officer actions
+
+Rectification
+
+Responsive behavior
+
+Existing synthetic data
+
+No previously working feature should become broken because of this UX enhancement.
+
+==================================================
+52. DO NOT DUPLICATE EXISTING FEATURES
+==================================================
+
+Before creating:
+
+new task component
+
+new document viewer
+
+new finding card
+
+new table
+
+new notification system
+
+new modal
+
+new audit component
+
+new Sahayak context
+
+CHECK whether the project already has an equivalent component.
+
+If yes:
+
+EXTEND IT.
+
+Do not create duplicate systems.
+
+==================================================
+53. IMPLEMENT IN SAFE INCREMENTS
+==================================================
+
+Even though this is one master instruction, implement the changes internally in safe stages.
+
+Suggested order:
+
+PHASE A
+
+Case context
+Breadcrumbs
+Progress tracker
+Case summary
+List-state preservation
+
+PHASE B
+
+My Tasks
+Today's Work
+Continue Last Case
+Quick Views
+
+PHASE C
+
+Finding-card standardization
+Progressive disclosure
+Evidence Chain
+Why Was This Flagged?
+
+PHASE D
+
+Document split-view
+Evidence navigation
+Officer Notes
+
+PHASE E
+
+Sahayak contextual awareness
+Quick actions
+Evidence links
+Draft assistance
+
+PHASE F
+
+Notifications
+Recent Activity
+Save & Continue Later
+Review Before Continuing
+
+PHASE G
+
+Accessibility
+Loading states
+Empty states
+Error states
+Keyboard productivity
+Performance optimization
+
+After each internal phase:
+
+verify existing functionality before continuing.
+
+Do NOT wait for me between phases unless a destructive architectural decision becomes unavoidable.
+
+==================================================
+54. FINAL UX TARGET
+==================================================
+
+The finished PRAMAAN experience should feel like this:
+
+Officer logs in.
+
+↓
+
+Officer immediately understands today's workload.
+
+↓
+
+Officer sees assigned applications and specific tasks.
+
+↓
+
+Officer opens APP-2026-1042.
+
+↓
+
+PRAMAAN clearly identifies:
+
+where the application is in the process
+
+what requires attention
+
+why it requires attention
+
+what evidence supports the finding
+
+what the officer can do next
+
+↓
+
+Officer opens a document.
+
+↓
+
+Original evidence and extracted/verified information appear together.
+
+↓
+
+PRAMAAN identifies a mismatch.
+
+↓
+
+Officer clicks:
+
+WHY WAS THIS FLAGGED?
+
+↓
+
+PRAMAAN shows the evidence chain.
+
+↓
+
+Officer asks Sahayak:
+
+"Explain this mismatch."
+
+↓
+
+Sahayak gives a plain-language explanation and links directly to evidence.
+
+↓
+
+Officer requests clarification.
+
+↓
+
+Officer confirms the action.
+
+↓
+
+Application state updates.
+
+↓
+
+Task state updates.
+
+↓
+
+Audit trail records the action.
+
+↓
+
+Officer selects:
+
+SAVE & CONTINUE LATER
+
+↓
+
+On returning, PRAMAAN restores useful context.
+
+This should feel like a genuine professional case-management and regulatory intelligence workflow.
+
+==================================================
+55. THE EXPERIENCE SHOULD BE CALM
+==================================================
+
+Do not confuse "advanced" with "busy."
+
+PRAMAAN should feel:
+
+CALM
+
+PRECISE
+
+TRUSTWORTHY
+
+EVIDENCE-DRIVEN
+
+CONSISTENT
+
+EXPLAINABLE
+
+PROFESSIONAL
+
+ACCOUNTABLE
+
+FAST TO OPERATE
+
+The officer should feel that PRAMAAN reduces their workload rather than giving them another complicated dashboard to manage.
+
+==================================================
+56. FINAL NON-NEGOTIABLE INSTRUCTION
+==================================================
+
+DO NOT CHANGE MY WEBSITE'S ESTABLISHED DESIGN.
+
+DO NOT REBUILD PRAMAAN.
+
+DO NOT REPLACE WORKING MODULES.
+
+DO NOT CREATE A SECOND VERSION OF THE APPLICATION.
+
+DO NOT DELETE EXISTING FUNCTIONALITY.
+
+DO NOT REGENERATE THE EXISTING DATASET.
+
+DO NOT SIMPLIFY THE EXISTING VERIFICATION SYSTEM.
+
+DO NOT CHANGE PRAMAAN BRANDING.
+
+DO NOT REMOVE SAHAYAK.
+
+DO NOT TURN THIS INTO A DIFFERENT WEBSITE.
+
+Instead:
+
+KEEP THE WEBSITE.
+
+KEEP THE DESIGN.
+
+KEEP THE DATA.
+
+KEEP THE WORKFLOWS.
+
+KEEP THE FUNCTIONALITY.
+
+KEEP THE BRANDING.
+
+KEEP THE EXISTING ARCHITECTURE WHERE PRACTICAL.
+
+Improve the experience INSIDE the existing system.
+
+The goal is not for someone to say:
+
+"PRAMAAN looks completely different."
+
+The goal is for someone to say:
+
+"PRAMAAN looks like the same system, but now everything is easier to find, easier to understand, easier to verify and faster to operate."
+
+The final product should feel suitable for daily use by AICTE regulatory staff processing large numbers of institutional applications.
+
+PRAMAAN should not merely DISPLAY intelligence.
+
+It should help an authorized officer move efficiently from:
+
+APPLICATION
+→ EVIDENCE
+→ FINDING
+→ EXPLANATION
+→ ACTION
+→ AUDIT
+
+while maintaining:
+
+HUMAN AUTHORITY
++
+EVIDENCE TRACEABILITY
++
+REGULATORY ACCOUNTABILITY.
+
+Implement these enhancements carefully within the EXISTING PRAMAAN application and perform a complete regression check before considering the update complete.
